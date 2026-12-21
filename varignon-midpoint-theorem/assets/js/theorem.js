@@ -35,9 +35,9 @@
     highlightStep();
   }
   const proof = [
-    {kicker:'STEP 01 / FIRST PAIR',title:'Look at triangle ABC.',text:'E and F are the middle points of AB and BC. The triangle midpoint rule tells us that EF is parallel to AC.',equation:'EF ∥ AC',edges:['edge-ef','edge-gh'],diagonal:'diag-ac'},
-    {kicker:'STEP 02 / SECOND PAIR',title:'Now look at the other triangles.',text:'The same triangle rule shows that FG and HE are both parallel to diagonal BD.',equation:'FG ∥ BD <span>and</span> HE ∥ BD',edges:['edge-fg','edge-he'],diagonal:'diag-bd'},
-    {kicker:'STEP 03 / THE BIG FINISH',title:'We found two parallel pairs!',text:'EF is parallel to HG, and FG is parallel to HE. Both pairs of opposite sides are parallel, so EFGH is a parallelogram. We did it!',equation:'EF ∥ HG <span>and</span> FG ∥ HE',edges:['edge-ef','edge-fg','edge-gh','edge-he'],diagonal:null}
+    {kicker:'STEP 01 / FIRST PAIR',title:'Look at triangle ABC.',text:'E and F are halfway along AB and BC. The triangle midpoint rule tells us EF is parallel to AC.',equation:'EF ∥ AC',edges:['edge-ef','edge-gh'],diagonal:'diag-ac'},
+    {kicker:'STEP 02 / SECOND PAIR',title:'Look at the other two triangles.',text:'The same rule shows FG and HE are both parallel to diagonal BD.',equation:'FG ∥ BD <span>and</span> HE ∥ BD',edges:['edge-fg','edge-he'],diagonal:'diag-bd'},
+    {kicker:'STEP 03 / THE BIG FINISH',title:'Both pairs are parallel!',text:'EF is parallel to HG, and FG is parallel to HE. Both pairs of opposite sides are parallel. That means EFGH is a parallelogram!',equation:'EF ∥ HG <span>and</span> FG ∥ HE',edges:['edge-ef','edge-fg','edge-gh','edge-he'],diagonal:null}
   ];
   function highlightStep() {
     document.querySelectorAll('.diagram-edge').forEach(el=>el.classList.remove('is-active'));
@@ -52,7 +52,7 @@
     $('proof-step-text').textContent=item.text;
     $('proof-equation').innerHTML=item.equation;
     $('proof-prev').disabled=step===0;
-    $('proof-next').innerHTML=step===2?'See the big finish <span>✓</span>':'Next! <span>→</span>';
+    $('proof-next').innerHTML=step===2?'Done! <span>✓</span>':'Next step <span>→</span>';
   }
   $('proof-prev').addEventListener('click',()=>{if(step>0){step--;highlightStep();}});
   $('proof-next').addEventListener('click',()=>{
