@@ -86,14 +86,14 @@
       activePart = nextIndex;
       updateProgress();
       splash.classList.add('show-next');
-    }, 620);
+    }, 920);
 
     releaseTimer = window.setTimeout(() => {
       splash.classList.remove('play', 'show-next');
       root.style.overflow = oldOverflow;
       locked = false;
       updateProgress();
-    }, 1010);
+    }, 1500);
   };
 
   const nextBoundaryReached = delta => {
