@@ -115,6 +115,3 @@ figcaption{text-align:center;color:#637b96;font-size:13px}
   .key-fact{font-size:14px}
   .proof-section p,.proof-section ol{font-size:14px}
 }
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-}
