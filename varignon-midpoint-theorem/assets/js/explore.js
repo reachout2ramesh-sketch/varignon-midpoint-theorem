@@ -11,10 +11,10 @@
       return;
     }
     if (answer === 'b') {
-      feedback.innerHTML = '<strong>That’s right! ⭐</strong> The four middle points always make a parallelogram. It does not have to be a rectangle or a square.';
+      feedback.innerHTML = '<strong>That’s right! ⭐</strong> The four middle points always make a parallelogram. Great job!';
       feedback.style.borderLeftColor = '#6b9c86';
     } else {
-      feedback.innerHTML = '<strong>Good try!</strong> The answer is a parallelogram. A rectangle or square can happen in special cases, but a parallelogram is always made.';
+      feedback.innerHTML = '<strong>Good try!</strong> The answer is a parallelogram. Try saying the theorem one more time: four middle points make a parallelogram.';
       feedback.style.borderLeftColor = '#d8b33f';
     }
   });
