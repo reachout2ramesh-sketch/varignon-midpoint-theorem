@@ -6,7 +6,7 @@
   const splash = document.createElement('div');
   splash.className = 'scroll-drop-transition';
   splash.setAttribute('aria-hidden', 'true');
-  splash.innerHTML = '<div class="scroll-drop-blob"></div>';
+  splash.innerHTML = '<div class="scroll-drop-ripple"></div><div class="scroll-drop-blob"><span class="drop-shine"></span></div><i class="splash-particle particle-one"></i><i class="splash-particle particle-two"></i><i class="splash-particle particle-three"></i><i class="splash-particle particle-four"></i>';
   document.body.appendChild(splash);
 
   let previousPart = 1;
@@ -66,7 +66,7 @@
     animationTimer = window.setTimeout(() => {
       splash.classList.remove('play');
       locked = false;
-    }, 1250);
+    }, 850);
   };
 
   if ('IntersectionObserver' in window) {
