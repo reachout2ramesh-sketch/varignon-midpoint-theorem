@@ -461,3 +461,50 @@ body{background:#fffdf6}
 }
 
 .hero > .section-jump{grid-column:1/-1}
+
+
+/* === AUTOMATIC SCROLL DROP TRANSITION === */
+.main-nav,.menu-toggle{display:none!important}
+.site-header{justify-content:space-between}
+.scroll-header-note{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:1px;color:#2775d8}
+.scroll-header-note span{font-size:19px;animation:scrollNudge 1.5s ease-in-out infinite}
+.scroll-cue{display:flex;align-items:center;gap:10px;margin:29px 0 0;color:#e9f5ff;font-size:12px;font-weight:700;letter-spacing:1.2px}
+.scroll-cue span{font-size:23px;animation:scrollNudge 1.5s ease-in-out infinite}
+@keyframes scrollNudge{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* The droplet is invisible until the reader naturally scrolls into the next part. */
+.scroll-drop-transition{
+  position:fixed;inset:0;z-index:9998;overflow:hidden;pointer-events:none;
+  visibility:hidden;
+}
+.scroll-drop-transition.play{visibility:visible}
+.scroll-drop-blob{
+  position:absolute;left:50%;top:50%;
+  width:48px;height:62px;
+  opacity:0;
+  background:linear-gradient(150deg,#68d9ff 0%,#2f8df0 45%,#164bb6 100%);
+  border-radius:58% 58% 68% 68% / 62% 62% 42% 42%;
+  box-shadow:inset -8px -10px 0 rgba(8,54,150,.12),0 12px 35px rgba(15,80,180,.18);
+  transform:translate(-50%,-50%) translateY(-65vh) scale(.25);
+}
+.scroll-drop-transition.play .scroll-drop-blob{
+  animation:dropFallAndBloom 1.18s cubic-bezier(.2,.7,.2,1) forwards;
+}
+@keyframes dropFallAndBloom{
+  0%{opacity:0;transform:translate(-50%,-50%) translateY(-68vh) scale(.24);border-radius:58% 58% 68% 68% / 62% 62% 42% 42%}
+  12%{opacity:1}
+  35%{opacity:1;transform:translate(-50%,-50%) translateY(1vh) scale(1);border-radius:58% 58% 68% 68% / 62% 62% 42% 42%}
+  48%{transform:translate(-50%,-50%) translateY(1vh) scale(1.8);border-radius:50%}
+  78%{opacity:1;transform:translate(-50%,-50%) translateY(1vh) scale(82);border-radius:50%}
+  100%{opacity:0;transform:translate(-50%,-50%) translateY(1vh) scale(82);border-radius:50%}
+}
+@media(max-width:760px){
+ .site-header{height:66px;padding-inline:18px}
+ .scroll-header-note{font-size:9px}
+ .scroll-cue{font-size:10px;margin-top:23px}
+ .scroll-drop-blob{width:38px;height:52px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scroll-header-note span,.scroll-cue span{animation:none}
+ .scroll-drop-transition{display:none}
+}
