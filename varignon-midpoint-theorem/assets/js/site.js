@@ -97,13 +97,13 @@
       window.setTimeout(() => {
         target.scrollIntoView({ behavior: 'auto', block: 'start' });
         history.pushState(null, '', targetId);
-      }, 340);
+      }, 570);
       window.setTimeout(() => transition.classList.add('revealing'), 420);
       window.setTimeout(() => {
         transition.classList.remove('active', 'revealing');
         moving = false;
         updateProgress();
-      }, 1080);
+      }, 1290);
     });
   });
 })();
