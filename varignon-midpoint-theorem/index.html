@@ -1,81 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="A clear student explanation of Pierre Varignon's midpoint theorem.">
-  <title>Varignon’s Midpoint Theorem</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffaf0">
+<meta name="description" content="A colourful, visual student explanation of Pierre Varignon's midpoint theorem.">
+<title>Varignon’s Midpoint Theorem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-title">VARIGNON’S MIDPOINT THEOREM</div>
-  </header>
-
-  <main>
-    <section class="author-section">
-      <div class="content-width">
-        <p class="section-label">THE MATHEMATICIAN</p>
-        <h1>Who was Pierre Varignon?</h1>
-        <p class="author-copy"><strong>Pierre Varignon (1654–1722)</strong> was a French mathematician who studied geometry and mechanics. His work gave his name to a famous result about the midpoints of a quadrilateral.</p>
-      </div>
-    </section>
-
-    <section class="theorem-section">
-      <div class="content-width">
-        <p class="section-label">THE THEOREM</p>
-        <h2>Varignon’s Midpoint Theorem</h2>
-        <p class="theorem-statement">Joining the midpoints of the four sides of any quadrilateral, in order, always forms a <strong>parallelogram.</strong></p>
-
-        <figure class="theorem-diagram">
-          <svg viewBox="0 0 600 405" role="img" aria-labelledby="diagram-title diagram-description">
-            <title id="diagram-title">Varignon’s midpoint theorem diagram</title>
-            <desc id="diagram-description">Quadrilateral ABCD. E, F, G and H are the midpoints of its sides. Joining E, F, G and H forms a parallelogram.</desc>
-            <polygon points="90,305 500,335 440,65 125,45" class="outer-shape"/>
-            <path d="M90 305 L440 65 M500 335 L125 45" class="diagonals"/>
-            <polygon points="295,320 470,200 282.5,55 107.5,175" class="inner-shape"/>
-            <g class="outer-points">
-              <circle cx="90" cy="305" r="6"/><circle cx="500" cy="335" r="6"/>
-              <circle cx="440" cy="65" r="6"/><circle cx="125" cy="45" r="6"/>
-            </g>
-            <g class="mid-points">
-              <circle cx="295" cy="320" r="8"/><circle cx="470" cy="200" r="8"/>
-              <circle cx="282.5" cy="55" r="8"/><circle cx="107.5" cy="175" r="8"/>
-            </g>
-            <g class="vertex-labels">
-              <text x="62" y="331">A</text><text x="511" y="360">B</text>
-              <text x="450" y="51">C</text><text x="105" y="28">D</text>
-            </g>
-            <g class="mid-labels">
-              <text x="299" y="347">E</text><text x="485" y="204">F</text>
-              <text x="275" y="31">G</text><text x="78" y="175">H</text>
-            </g>
-          </svg>
-          <figcaption>ABCD is the original quadrilateral. E, F, G and H are the four midpoints.</figcaption>
-        </figure>
-
-        <div class="key-fact">
-          <strong>Remember:</strong> A midpoint is the exact halfway point of a line segment.
-        </div>
-
-        <div class="proof-section">
-          <h3>Why is it true?</h3>
-          <p>We use the <strong>Triangle Midpoint Theorem:</strong> the line joining the midpoints of two sides of a triangle is parallel to its third side.</p>
-          <ol>
-            <li>In triangle ABC, <strong>EF ∥ AC</strong>.</li>
-            <li>In triangle ADC, <strong>HG ∥ AC</strong>. So, <strong>EF ∥ HG</strong>.</li>
-            <li>Similarly, <strong>FG ∥ BD</strong> and <strong>HE ∥ BD</strong>. So, <strong>FG ∥ HE</strong>.</li>
-          </ol>
-          <p class="proof-result">Both pairs of opposite sides are parallel. Therefore, <strong>EFGH is a parallelogram.</strong></p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">MADE BY ANEESH</footer>
+<header class="site-header"><div class="header-inner">
+ <div class="brand-mark" aria-hidden="true">V<span>!</span></div>
+ <div class="site-title">VARIGNON’S MIDPOINT THEOREM</div>
+ <svg class="header-doodle" viewBox="0 0 90 48" aria-hidden="true"><path d="M5 38L30 7L56 38Z" fill="#bde9dc" stroke="#2c8f83" stroke-width="2.5" stroke-linejoin="round"/><circle cx="72" cy="13" r="6" fill="#ffd66f"/><path d="M72 1V5M72 21V25M60 13H64M80 13H84" stroke="#dfaa36" stroke-width="2.5" stroke-linecap="round"/></svg>
+</div></header>
+<main>
+<section class="author-section"><div class="content-width author-layout">
+ <div class="author-copy">
+  <p class="section-label"><span class="label-dot"></span> THE MATHEMATICIAN</p>
+  <h1>Meet Pierre<br><em>Varignon</em></h1>
+  <p><strong>Pierre Varignon (1654–1722)</strong> was a French mathematician who studied geometry and mechanics. His work gave its name to a famous theorem about the midpoints of a quadrilateral.</p>
+  <div class="author-facts"><span>FRENCH MATHEMATICIAN</span><span>1654–1722</span></div>
+ </div>
+ <div class="author-art" aria-hidden="true">
+  <svg viewBox="0 0 470 330">
+   <path d="M57 166C19 103 93 29 184 43C271 -2 402 42 411 136C454 227 367 302 264 285C161 334 65 276 57 166Z" fill="#dff2ff"/>
+   <circle cx="367" cy="66" r="27" fill="#ffe18e"/><path d="M367 29V17M367 115V103M330 66H318M416 66H404M341 40L332 31M393 92L402 101M393 40L402 31" stroke="#dba633" stroke-width="4" stroke-linecap="round"/>
+   <path d="M74 223L133 120L195 223Z" fill="#bce8d9" stroke="#348e80" stroke-width="4" stroke-linejoin="round"/><path d="M133 120V223M74 223L164 171" stroke="#348e80" stroke-width="2.5" stroke-dasharray="5 5"/>
+   <rect x="216" y="175" width="165" height="91" rx="12" fill="#fff" stroke="#2869b9" stroke-width="4" transform="rotate(-5 216 175)"/>
+   <path d="M227 194L289 189L358 184M228 211L289 207L358 201M230 229L291 224L358 219" fill="none" stroke="#9dc6ee" stroke-width="4" stroke-linecap="round"/>
+   <path d="M255 66L305 115L357 55L405 111" fill="none" stroke="#2769c3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="255" cy="66" r="6" fill="#2769c3"/><circle cx="305" cy="115" r="6" fill="#2769c3"/><circle cx="357" cy="55" r="6" fill="#2769c3"/><circle cx="405" cy="111" r="6" fill="#2769c3"/>
+   <path d="M191 76L198 62L205 76L220 83L205 90L198 105L191 90L176 83Z" fill="#ffcb5a"/><circle cx="92" cy="75" r="8" fill="#f5a99d"/><path d="M95 270L104 260L113 270L104 280Z" fill="#f4a99c"/>
+  </svg><span class="art-caption">A world of shapes &amp; ideas</span>
+ </div>
+</div></section>
+<section class="theorem-section"><div class="content-width">
+ <p class="section-label"><span class="label-dot"></span> THE MAIN IDEA</p>
+ <h2>Varignon’s <em>Midpoint Theorem</em></h2>
+ <p class="theorem-statement">Joining the midpoints of the four sides of any quadrilateral, in order, always forms a <strong>parallelogram.</strong></p>
+ <figure class="theorem-diagram">
+  <div class="diagram-topline"><span><i class="legend-blue"></i> ORIGINAL QUADRILATERAL</span><span><i class="legend-gold"></i> MIDPOINT PARALLELOGRAM</span></div>
+  <svg viewBox="0 0 600 405" role="img" aria-labelledby="diagram-title diagram-description">
+   <title id="diagram-title">Varignon’s midpoint theorem diagram</title><desc id="diagram-description">Quadrilateral ABCD. E, F, G and H are the midpoints of its sides. Joining E, F, G and H forms a parallelogram.</desc>
+   <path d="M90 305L500 335L440 65L125 45Z" class="outer-shape"/>
+   <path d="M90 305L440 65M500 335L125 45" class="diagonals"/>
+   <path d="M295 320L470 200L282.5 55L107.5 175Z" class="inner-shape"/>
+   <g class="outer-points"><circle cx="90" cy="305" r="6"/><circle cx="500" cy="335" r="6"/><circle cx="440" cy="65" r="6"/><circle cx="125" cy="45" r="6"/></g>
+   <g class="mid-points"><circle cx="295" cy="320" r="9"/><circle cx="470" cy="200" r="9"/><circle cx="282.5" cy="55" r="9"/><circle cx="107.5" cy="175" r="9"/></g>
+   <g class="vertex-labels"><text x="62" y="331">A</text><text x="511" y="360">B</text><text x="450" y="51">C</text><text x="105" y="28">D</text></g>
+   <g class="mid-labels"><text x="299" y="347">E</text><text x="485" y="204">F</text><text x="275" y="31">G</text><text x="78" y="175">H</text></g>
+   <path d="M295 320L470 200L282.5 55L107.5 175Z" class="highlight-side"/>
+  </svg><figcaption>The four yellow points are the midpoints of the four sides.</figcaption>
+ </figure>
+ <div class="definition-row"><div class="definition-icon" aria-hidden="true">½</div><p><strong>Midpoint:</strong> the exact halfway point of a line segment.</p></div>
+ <div class="proof-section">
+  <div class="proof-copy">
+   <p class="section-label"><span class="label-dot"></span> THE PROOF</p><h3>Why does it work?</h3>
+   <p>We use the <strong>Triangle Midpoint Theorem:</strong> the line joining the midpoints of two sides of a triangle is parallel to its third side.</p>
+   <ol>
+    <li>In triangle ABC, <strong>EF ∥ AC</strong>.</li>
+    <li>In triangle ADC, <strong>HG ∥ AC</strong>. So, <strong>EF ∥ HG</strong>.</li>
+    <li>In the other two triangles, <strong>FG ∥ BD</strong> and <strong>HE ∥ BD</strong>.</li>
+   </ol>
+   <p class="proof-result">Both pairs of opposite sides are parallel. Therefore, <strong>EFGH is a parallelogram.</strong></p>
+  </div>
+  <figure class="triangle-visual">
+   <p>TRIANGLE MIDPOINT RULE</p>
+   <svg viewBox="0 0 340 240" role="img" aria-label="Triangle ABC with E and F as midpoints and EF parallel to AC">
+    <path d="M38 190L292 190L150 35Z" class="triangle-outline"/>
+    <path d="M164 190L221 112" class="triangle-midline"/>
+    <path d="M38 190L150 35" class="triangle-side-highlight"/>
+    <circle cx="164" cy="190" r="6" class="triangle-dot"/><circle cx="221" cy="112" r="6" class="triangle-dot"/>
+    <g class="triangle-labels"><text x="20" y="210">A</text><text x="298" y="210">B</text><text x="145" y="25">C</text><text x="158" y="216">E</text><text x="230" y="108">F</text></g>
+    <path d="M95 125L104 132M102 132L111 139M239 146L248 153M246 153L255 160" class="tick-marks"/>
+   </svg><figcaption>EF is parallel to AC.</figcaption>
+  </figure>
+ </div>
+</div></section>
+</main>
+<footer class="site-footer"><span class="footer-star">✦</span><span>MADE BY ANEESH</span><span class="footer-star">✦</span></footer>
 </body>
 </html>
