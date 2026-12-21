@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: varignon-midpoint-theorem
+    runtime: static
+    buildCommand: echo "No build step required"
+    staticPublishPath: .
+    previews:
+      generation: automatic
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
