@@ -1,13 +1,17 @@
 (() => {
   const progress = document.getElementById('reading-progress-bar');
-  const menuButton = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('.main-nav');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const transition = document.createElement('div');
-  transition.className = 'page-transition';
-  transition.setAttribute('aria-hidden', 'true');
-  transition.innerHTML = '<div class="liquid"></div><div class="drop"></div>';
-  document.body.appendChild(transition);
+
+  // The blue drop plays automatically as each new part enters view.
+  const splash = document.createElement('div');
+  splash.className = 'scroll-drop-transition';
+  splash.setAttribute('aria-hidden', 'true');
+  splash.innerHTML = '<div class="scroll-drop-blob"></div>';
+  document.body.appendChild(splash);
+
+  let previousPart = 1;
+  let animationTimer = null;
+  let locked = false;
 
   const updateProgress = () => {
     if (!progress) return;
@@ -18,22 +22,9 @@
   window.addEventListener('resize', updateProgress);
   updateProgress();
 
-  if (menuButton && nav) {
-    menuButton.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-    });
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      menuButton.setAttribute('aria-expanded', 'false');
-      menuButton.setAttribute('aria-label', 'Open navigation');
-    }));
-  }
-
   const revealItems = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries, obs) => {
+    const revealObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
@@ -41,8 +32,10 @@
         }
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
-    revealItems.forEach(item => observer.observe(item));
-  } else revealItems.forEach(item => item.classList.add('is-visible'));
+    revealItems.forEach(item => revealObserver.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add('is-visible'));
+  }
 
   const hero = document.querySelector('.hero');
   if (hero) {
@@ -56,54 +49,39 @@
     });
   }
 
-  const sectionLinks = [...document.querySelectorAll('.main-nav a[href^="#"]')];
-  const sections = sectionLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  const parts = [
+    document.getElementById('part1'),
+    document.getElementById('part2'),
+    document.getElementById('part3')
+  ].filter(Boolean);
+
+  const playDrop = () => {
+    if (reduceMotion || locked) return;
+    locked = true;
+    splash.classList.remove('play');
+    // Force a fresh animation when the next section is reached.
+    void splash.offsetWidth;
+    splash.classList.add('play');
+    window.clearTimeout(animationTimer);
+    animationTimer = window.setTimeout(() => {
+      splash.classList.remove('play');
+      locked = false;
+    }, 1250);
+  };
+
   if ('IntersectionObserver' in window) {
-    const activeObserver = new IntersectionObserver(entries => {
+    const partObserver = new IntersectionObserver(entries => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          sectionLinks.forEach(link => {
-            const active = link.getAttribute('href') === '#' + entry.target.id;
-            if (active) link.setAttribute('aria-current', 'location');
-            else link.removeAttribute('aria-current');
-          });
+        if (!entry.isIntersecting) return;
+        const currentPart = parts.indexOf(entry.target) + 1;
+        if (currentPart > previousPart) {
+          previousPart = currentPart;
+          playDrop();
+        } else if (currentPart < previousPart) {
+          previousPart = currentPart;
         }
       });
-    }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
-    sections.forEach(section => activeObserver.observe(section));
+    }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
+    parts.forEach(part => partObserver.observe(part));
   }
-
-  let moving = false;
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', event => {
-      const targetId = link.getAttribute('href');
-      if (!targetId || targetId === '#') return;
-      const target = document.querySelector(targetId);
-      if (!target) return;
-      event.preventDefault();
-      if (moving) return;
-      if (menuButton && nav) {
-        nav.classList.remove('open');
-        menuButton.setAttribute('aria-expanded', 'false');
-      }
-      if (reduceMotion) {
-        target.scrollIntoView({ behavior: 'auto', block: 'start' });
-        history.pushState(null, '', targetId);
-        return;
-      }
-      moving = true;
-      transition.classList.remove('revealing');
-      transition.classList.add('active');
-      window.setTimeout(() => {
-        target.scrollIntoView({ behavior: 'auto', block: 'start' });
-        history.pushState(null, '', targetId);
-      }, 570);
-      window.setTimeout(() => transition.classList.add('revealing'), 420);
-      window.setTimeout(() => {
-        transition.classList.remove('active', 'revealing');
-        moving = false;
-        updateProgress();
-      }, 1290);
-    });
-  });
 })();
