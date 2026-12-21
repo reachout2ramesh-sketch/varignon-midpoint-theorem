@@ -268,3 +268,99 @@ p,.property-card>p:not(.eyebrow),.intro-text,.conclusion-copy,.proof-step-conten
  .hero-art:after{width:25px;height:25px;right:-8px}
  .property-card:after{opacity:.65}
 }
+
+
+/* === SHAPE EXPLORERS: FRIENDLY CLASSROOM EDITION === */
+:root{--paper:#fffdf6;--ink:#183b68;--muted:#58769a;--blue:#2878e8;--blue-dark:#174aa8;--blue-soft:#e8f5ff;--gold:#ffca58;--gold-soft:#fff3cc;--line:#d6eaff;--mint:#dff8ed;--coral:#ffe4dc;--pink:#fce8f5;--shadow:0 12px 30px rgba(44,104,177,.10)}
+html{background:#fffdf6}
+body{background-color:#fffdf6;color:#183b68}
+.site-header{background:rgba(255,253,246,.94);border-bottom:3px solid #eaf4ff;box-shadow:0 5px 18px rgba(44,104,177,.07)}
+.brand-mark{border-radius:17px;background:#2878e8;box-shadow:0 5px 0 #b9dcff;transform:rotate(-7deg)}
+.brand-name{letter-spacing:.5px;color:#174aa8}.brand-name small{letter-spacing:.3px;color:#6385ad}
+.main-nav a{font-size:14px;color:#53769e}.main-nav a[aria-current=page]{background:#fff0bd;color:#174aa8;box-shadow:0 3px 0 #f7d77e}
+.header-note{font-weight:700;background:#e8f5ff;border-radius:999px;padding:10px 16px}
+.hero{min-height:650px}
+.hero:before{left:-10%;top:1%;width:69%;height:105%;border-radius:0 46% 38% 0/0 40% 60% 0;background:linear-gradient(145deg,#2775e7 0%,#3188f0 60%,#55c8ef 100%)}
+.hero:after{border-color:#ffe49a}
+.hero h1{font-size:clamp(52px,6vw,82px);line-height:1.08;letter-spacing:-1.5px;text-transform:none}
+.hero h1 em{color:#ffe18a}
+.hero .eyebrow{font-size:13px;letter-spacing:1px}
+.hero .hero-intro{display:block!important;max-width:480px;margin:22px 0 0;color:#fff;font-size:19px;line-height:1.55;font-weight:700}
+.hero-actions{margin-top:28px}
+.hero-actions .button{background:#ffdf82;color:#174aa8;border:3px solid #fff;padding:15px 25px;border-radius:999px;font-size:17px;box-shadow:0 7px 0 #174aa8,0 13px 25px rgba(12,50,120,.18);transition:transform .2s,box-shadow .2s}
+.hero-actions .button:hover{transform:translateY(-3px);box-shadow:0 10px 0 #174aa8,0 17px 28px rgba(12,50,120,.18)}
+.hero-actions .button span{color:#174aa8}
+.hero-art{border:4px solid #fff;border-radius:34px;box-shadow:0 10px 0 #bde5ff,0 24px 48px rgba(18,67,135,.16);transform:rotate(1deg);background:#fff}
+.hero-art:before{border:3px dashed #b9dcff;border-radius:25px}
+.art-topline{font-size:12px;font-weight:700;color:#2878e8}.art-caption{font-size:14px;font-weight:700;color:#426b96}
+.caption-dot{background:#ffbe43;box-shadow:0 0 0 5px #fff0c8}
+.section{padding-top:75px;padding-bottom:75px}
+.section-index{font-size:12px;letter-spacing:1px;color:#2878e8;font-weight:700}
+.intro-heading h2,.definition-title h2,.interactive-heading h2,.conclusion-grid h2,.chapter-footer h2,.knowledge-grid h2,.closing-note h2{font-size:clamp(35px,4.3vw,56px);line-height:1.15;letter-spacing:-.6px}
+.intro-heading h2 em,.definition-title h2 em,.interactive-heading h2 em,.conclusion-grid h2 em,.chapter-footer h2 em,.knowledge-grid h2 em,.closing-note h2 em{color:#2878e8}
+.intro-text,.conclusion-copy{font-size:18px;line-height:1.75}
+.intro-text .lead{font-size:21px;line-height:1.55;font-weight:700;color:#214f83}
+.text-link{font-size:16px;font-weight:700;color:#2878e8}
+.next-chapter{background:#eaf6ff;border:3px dashed #b9dcff;border-radius:30px;padding:34px 38px;margin-bottom:75px}
+.next-chapter h2{font-size:clamp(28px,3.5vw,40px)}.next-chapter>div>p:not(.eyebrow){font-size:17px;max-width:620px}
+.chapter-arrow{background:#ffdb78;color:#174aa8;border:3px solid #fff;box-shadow:0 5px 0 #e7bd58}
+.page-hero{padding-top:65px;padding-bottom:45px}
+.page-hero .hero-intro{display:block!important;max-width:700px;font-size:19px;line-height:1.6;color:#45698e}
+.page-hero h1{font-size:clamp(43px,5.8vw,72px);line-height:1.12}
+.page-number-card{border:3px solid white;background:#fff0bd;border-radius:28px;box-shadow:0 7px 0 #f5d985}
+.page-number-card strong{color:#2878e8;font-size:72px}.page-number-card>span,.page-number-card small{font-weight:700;color:#426b96}
+.definition-section{padding-bottom:64px}
+.theorem-statement,.diagram-panel,.proof-panel,.property-card,.quiz-card{border:3px solid #d9edff;border-radius:28px;box-shadow:0 7px 0 #e5f3ff,0 14px 30px rgba(37,103,178,.08)}
+.theorem-statement{background:#fff}.statement-label{background:#fff0bd;padding:7px 12px;border-radius:999px;color:#174aa8}
+.theorem-statement>p{font-size:clamp(19px,2.3vw,25px);line-height:1.55}.statement-foot{color:#6c87a6;font-size:11px}
+.midpoint-note{background:#e8f8ef;border:0;border-left:7px solid #52c69a;border-radius:10px 24px 24px 10px;padding:20px 23px}
+.midpoint-note p{font-size:16px;line-height:1.65}.note-symbol{background:#52c69a;color:#fff;border-radius:50%}
+.interactive-section{background:#edf7ff;border:0;padding:72px 0}.interactive-heading{align-items:end}
+.interactive-heading>p{font-size:17px;line-height:1.65;max-width:390px}
+.diagram-panel{background:#fff;border-color:#d6eaff;padding:22px}.diagram-toolbar{font-size:13px;font-weight:700}
+.quiet-button{background:#fff0bd;border-radius:999px;padding:11px 16px;color:#174aa8;font-size:14px;font-weight:700}
+.diagram-bottom{font-size:13px;color:#59799b}.proof-panel{background:#fff;padding:29px}
+.proof-panel-top{font-size:13px}.proof-step-content h3{font-size:27px}.proof-step-content p{font-size:17px;line-height:1.7}
+.equation-card{background:#fff4cf;border:2px dashed #f2ce72;border-radius:16px;font-size:20px}
+.circle-control{background:#e8f5ff;border:2px solid #cce7ff}.button-primary{font-size:16px;padding:14px 22px}.proof-hint{font-size:13px}
+.conclusion-section{padding-top:70px;padding-bottom:65px}
+.final-equation{background:#eaf7ff;border:2px dashed #b5ddff;border-radius:18px;padding:18px;font-size:18px}
+.chapter-footer{border-top:3px dotted #b9dcff;padding-top:35px;padding-bottom:50px}
+.property-grid{gap:22px}.property-card{background:#fff;padding:27px;transition:transform .22s,box-shadow .22s}
+.property-card:nth-child(1){background:#fff8df}.property-card:nth-child(2){background:#eaf6ff}.property-card:nth-child(3){background:#eaf8f0}
+.property-number{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:#2878e8;font-size:17px;font-weight:700;box-shadow:0 3px 0 #d6eaff}
+.property-card h3{font-size:24px}.property-card>p:not(.eyebrow){font-size:16px;line-height:1.65}
+.property-formula{display:inline-block;background:#fff;border:2px dashed #c8e3fa;border-radius:13px;padding:9px 12px;font-size:16px;font-weight:700;color:#174aa8}
+.small-note{font-size:13px;line-height:1.6}
+.knowledge-section{padding-top:70px;padding-bottom:70px}.knowledge-lead{font-size:18px}
+.quiz-card{background:#fff;padding:28px}.quiz-question{font-size:21px;line-height:1.5}
+.quiz-option{border:2px solid #d8eaff;border-radius:15px;padding:13px 15px;font-size:16px;font-weight:700;background:#fbfdff}
+.quiz-option:has(input:checked){background:#fff4cf;border-color:#f0ca65}
+.option-letter{background:#e7f3ff;color:#2878e8;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+.quiz-submit{margin-top:12px}.quiz-feedback{border-radius:15px;background:#eaf8f0;padding:15px;font-size:15px;line-height:1.6}
+.closing-note{background:#fff1c9;border:3px dashed #f3d37a;border-radius:32px;padding:45px 38px 50px;margin-bottom:70px;text-align:center}
+.closing-note .closing-ornament{font-size:44px;color:#f2ad2e}.closing-note h2{font-size:clamp(35px,4.8vw,55px)}
+.closing-note>p:not(.eyebrow){font-size:18px;max-width:640px;margin:15px auto 22px}.closing-note .text-link{display:inline-block}
+.site-footer{background:#174aa8;padding:30px 0}.footer-inner{font-size:12px}
+.footer-brand .brand-mark{background:#ffdf82;color:#174aa8;box-shadow:0 3px 0 #d3a945}
+.footer-brand .brand-name,.footer-inner>p,.footer-inner>div{color:#e9f4ff}
+.vector-doodle{opacity:.9}.vector-doodle.doodle-star{color:#ffe18a}.vector-doodle.doodle-circle{border-color:#9be5d0}.vector-doodle.doodle-cross{color:#ffd0c4}.vector-doodle.doodle-triangle{color:#c7efff}
+.reveal{transition:opacity .65s ease,transform .65s cubic-bezier(.2,.85,.25,1)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:4px solid #ffbd3f;outline-offset:4px}
+@media(max-width:760px){
+ .site-header{background:rgba(255,253,246,.98)}.main-nav{background:#fffdf6;box-shadow:0 15px 20px rgba(25,70,130,.10)}
+ .hero{padding:52px 20px 48px;gap:27px}.hero:before{width:115%;height:67%;left:-12%;top:-2%;border-radius:0 0 38% 12%/0 0 23% 12%}
+ .hero h1{font-size:clamp(45px,11vw,65px);letter-spacing:-1px}.hero .hero-intro{font-size:17px;margin-top:14px}
+ .hero-art{border-radius:24px;padding:13px}.art-caption{font-size:12px}
+ .page-hero{padding-top:42px}.page-hero h1{font-size:clamp(37px,9.4vw,54px)}.page-hero .hero-intro{font-size:16px;line-height:1.55}
+ .section{padding-top:52px;padding-bottom:56px}.intro-text,.conclusion-copy{font-size:16px}
+ .next-chapter{padding:24px 20px;margin-bottom:45px;border-radius:23px}.next-chapter>div>p:not(.eyebrow){font-size:15px}
+ .definition-section{padding-bottom:48px}.theorem-statement{padding:20px}.theorem-statement>p{font-size:19px}
+ .midpoint-note{padding:15px 16px}.interactive-section{padding:48px 0}.interactive-heading>p{font-size:15px}
+ .diagram-panel{padding:12px}.diagram-bottom{font-size:11px}.proof-panel{padding:20px}
+ .proof-step-content h3{font-size:23px}.proof-step-content p{font-size:15px}
+ .property-card{padding:20px}.property-card h3{font-size:22px}.property-card>p:not(.eyebrow){font-size:14px}
+ .quiz-card{padding:19px}.quiz-question{font-size:18px}.quiz-option{font-size:14px}
+ .closing-note{padding:29px 19px 34px;border-radius:24px;margin-bottom:45px}.closing-note>p:not(.eyebrow){font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.hero-copy>*{animation:none!important}.hero-art,.vector-doodle{animation:none!important}}
