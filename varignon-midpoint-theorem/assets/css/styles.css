@@ -685,3 +685,77 @@ body{background:#fffdf6}
   .splash-particle{width:9px;height:14px}
 }
 @media(prefers-reduced-motion:reduce){.scroll-drop-transition{display:none!important}}
+
+
+/* === SIMPLE STATIC STUDENT PAGE: NO ANIMATIONS === */
+*,*::before,*::after{
+  animation:none!important;
+  transition:none!important;
+  scroll-behavior:auto!important;
+}
+html,body{background:#fffdf6;color:#183b68}
+body{font-family:"Fuzzy Bubbles","Trebuchet MS",sans-serif;font-size:17px;line-height:1.6}
+.site-header.simple-header{
+  position:relative;height:76px;padding:0 max(22px,calc((100vw - 1080px)/2));
+  border:0;background:#fffdf6;box-shadow:none;backdrop-filter:none;
+}
+.brand-mark{background:#2878e8;color:#fff;border:0;border-radius:12px}
+.brand-name{font-family:"Fuzzy Bubbles",sans-serif!important;color:#174aa8;letter-spacing:.5px}
+.brand-name small{font-size:9px;letter-spacing:.5px;color:#7390b5}
+.simple-hero{
+  display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center;
+  min-height:510px;padding-top:40px;padding-bottom:54px;
+}
+.simple-label{font-size:12px;font-weight:700;letter-spacing:1.2px;color:#2878e8;margin:0 0 14px}
+.simple-hero h1{font-size:clamp(42px,5.6vw,70px);line-height:1.05;letter-spacing:-1.5px;margin:0 0 18px;color:#174a8e}
+.simple-hero h1 em,.simple-content h2 em{font-style:normal;color:#2878e8}
+.simple-intro{font-size:18px;line-height:1.65;max-width:480px;margin:0;color:#4c6b91}
+.simple-hero-art{
+  position:relative;background:#eef7ff;border-radius:28px;padding:18px 20px 12px;
+  border:3px solid #d6eaff;box-shadow:0 7px 0 #dcefff;
+}
+.simple-hero-art svg{display:block;width:100%;height:auto}
+.simple-hero-art>p{text-align:center;font-size:14px;font-weight:700;color:#52749b;margin:0 0 6px}
+.art-star{position:absolute;color:#f2b83f;font-size:30px}
+.star-one{top:10px;right:18px}.star-two{bottom:43px;left:10px;font-size:23px}
+.simple-section{padding:58px 0}
+.theorem-simple{background:#eef7ff;border-top:3px solid #dceeff;border-bottom:3px solid #dceeff}
+.simple-content{max-width:900px}
+.simple-content h2{font-size:clamp(34px,4.4vw,50px);line-height:1.12;margin:0 0 22px;color:#174a8e}
+.simple-rule{background:#fff;padding:22px 25px;border:3px solid #d6eaff;border-radius:20px;box-shadow:0 5px 0 #dcefff;font-size:19px;line-height:1.65}
+.proof-simple{margin-top:26px;padding:0 4px}
+.proof-simple h3,.quiz-simple h3{font-size:23px;margin:0 0 8px;color:#174a8e}
+.proof-simple p{font-size:16px;margin:7px 0}
+.proof-simple p strong{color:#1c65c6}
+.recap-simple{padding-top:54px;padding-bottom:65px}
+.three-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 30px}
+.three-steps p{display:flex;align-items:center;gap:11px;padding:15px;background:#fff2c9;border-radius:16px;margin:0;font-size:15px;font-weight:700}
+.three-steps p:nth-child(2){background:#e7f3ff}
+.three-steps p:nth-child(3){background:#e4f8ed}
+.three-steps b{display:grid;place-items:center;flex:0 0 30px;height:30px;background:#fff;border-radius:50%;color:#2878e8}
+.quiz-simple{max-width:620px;padding:22px 24px;background:#fff;border:3px solid #e1efff;border-radius:22px}
+.quiz-simple>p{font-size:16px;margin:0 0 12px}
+.quiz-simple .quiz-option{display:flex;align-items:center;gap:11px;padding:10px 12px;border:2px solid #e0edfa;border-radius:12px;margin:8px 0;font-size:15px;font-weight:700}
+.quiz-simple .quiz-option:has(input:checked){background:#fff5d8;border-color:#f0ca65}
+.quiz-simple .quiz-option input{accent-color:#2878e8;width:17px;height:17px}
+.quiz-submit{margin-top:10px;border:0;border-radius:999px;background:#1d62c3;color:white;padding:12px 20px;font-family:"Fuzzy Bubbles",sans-serif;font-size:15px;font-weight:700}
+.quiz-feedback{margin-top:14px;padding:12px 15px;border-radius:12px;background:#e4f8ed;font-size:15px}
+.simple-footer{padding:22px;text-align:center;background:#174a8e;color:#eaf5ff;font-size:11px;font-weight:700;letter-spacing:1px}
+.reveal,.reveal.is-visible{opacity:1!important;transform:none!important}
+.vector-doodle,.page-transition,.scroll-drop-transition,.scroll-cue,.scroll-header-note{display:none!important}
+@media(max-width:760px){
+ .site-header.simple-header{height:66px;padding-inline:18px}
+ .simple-hero{grid-template-columns:1fr;gap:22px;padding-top:34px;padding-bottom:40px;min-height:0}
+ .simple-hero h1{font-size:clamp(40px,11vw,58px)}
+ .simple-intro{font-size:16px}
+ .simple-hero-art{max-width:520px;width:100%;margin:auto}
+ .simple-section{padding:43px 0}
+ .simple-rule{font-size:17px;padding:18px}
+ .proof-simple p{font-size:14px}
+ .three-steps{grid-template-columns:1fr;gap:9px}
+ .three-steps p{padding:12px 14px}
+ .quiz-simple{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
