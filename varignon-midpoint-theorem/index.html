@@ -3,89 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffdf6">
-  <meta name="description" content="A simple visual explanation of Varignon's theorem for students.">
-  <title>Varignon's Theorem — Shape Explorers</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A clear student explanation of Pierre Varignon's midpoint theorem.">
+  <title>Varignon’s Midpoint Theorem</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script defer src="assets/js/explore.js"></script>
 </head>
-<body id="top">
-  <header class="site-header simple-header">
-    <a class="brand" href="#top" aria-label="Back to top">
-      <span class="brand-mark">V<span>.</span></span>
-      <span class="brand-name">SHAPE EXPLORERS<small>VARIGNON’S THEOREM</small></span>
-    </a>
+<body>
+  <header class="site-header">
+    <div class="site-title">VARIGNON’S MIDPOINT THEOREM</div>
   </header>
 
   <main>
-    <section class="simple-hero shell">
-      <div>
-        <p class="simple-label">A LITTLE GEOMETRY</p>
-        <h1>THE SECRET<br><em>FOUR-SIDED SHAPE</em></h1>
-        <p class="simple-intro">Pierre Varignon was a French mathematician. His theorem shows a special shape hiding inside every quadrilateral.</p>
-      </div>
-      <div class="simple-hero-art" aria-hidden="true">
-        <span class="art-star star-one">✦</span>
-        <span class="art-star star-two">✳</span>
-        <svg viewBox="0 0 440 330" role="img" aria-label="A quadrilateral with the four side midpoints joined to form a parallelogram">
-          <path d="M54 246 L365 270 L305 52 L105 38 Z" fill="#dcedff" stroke="#2468c7" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M209.5 258 L335 161 L205 45 L79.5 142 Z" fill="#ffe49a" stroke="#dfaa24" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M54 246 L305 52 M365 270 L105 38" stroke="#78a5d7" stroke-width="2.5" stroke-dasharray="7 7"/>
-          <g fill="#2468c7"><circle cx="54" cy="246" r="6"/><circle cx="365" cy="270" r="6"/><circle cx="305" cy="52" r="6"/><circle cx="105" cy="38" r="6"/></g>
-          <g fill="#dfaa24" stroke="#fff" stroke-width="2"><circle cx="209.5" cy="258" r="8"/><circle cx="335" cy="161" r="8"/><circle cx="205" cy="45" r="8"/><circle cx="79.5" cy="142" r="8"/></g>
-          <g font-family="Fuzzy Bubbles, sans-serif" font-size="16" font-weight="700" fill="#174a8e">
-            <text x="30" y="269">A</text><text x="375" y="289">B</text><text x="313" y="39">C</text><text x="89" y="27">D</text>
-            <text x="216" y="284" fill="#94680c">E</text><text x="347" y="158" fill="#94680c">F</text><text x="205" y="25" fill="#94680c">G</text><text x="54" y="142" fill="#94680c">H</text>
-          </g>
-        </svg>
-        <p>Four midpoints make a parallelogram.</p>
+    <section class="author-section">
+      <div class="content-width">
+        <p class="section-label">THE MATHEMATICIAN</p>
+        <h1>Who was Pierre Varignon?</h1>
+        <p class="author-copy"><strong>Pierre Varignon (1654–1722)</strong> was a French mathematician who studied geometry and mechanics. His work gave his name to a famous result about the midpoints of a quadrilateral.</p>
       </div>
     </section>
 
-    <section class="simple-section theorem-simple" id="theorem">
-      <div class="shell simple-content">
-        <p class="simple-label">THE MAIN IDEA</p>
-        <h2>Varignon’s <em>theorem</em></h2>
-        <div class="simple-rule">
-          Mark the midpoint of each side of any quadrilateral. Join the four midpoints in order. The shape formed is always a <strong>parallelogram.</strong>
+    <section class="theorem-section">
+      <div class="content-width">
+        <p class="section-label">THE THEOREM</p>
+        <h2>Varignon’s Midpoint Theorem</h2>
+        <p class="theorem-statement">Joining the midpoints of the four sides of any quadrilateral, in order, always forms a <strong>parallelogram.</strong></p>
+
+        <figure class="theorem-diagram">
+          <svg viewBox="0 0 600 405" role="img" aria-labelledby="diagram-title diagram-description">
+            <title id="diagram-title">Varignon’s midpoint theorem diagram</title>
+            <desc id="diagram-description">Quadrilateral ABCD. E, F, G and H are the midpoints of its sides. Joining E, F, G and H forms a parallelogram.</desc>
+            <polygon points="90,305 500,335 440,65 125,45" class="outer-shape"/>
+            <path d="M90 305 L440 65 M500 335 L125 45" class="diagonals"/>
+            <polygon points="295,320 470,200 282.5,55 107.5,175" class="inner-shape"/>
+            <g class="outer-points">
+              <circle cx="90" cy="305" r="6"/><circle cx="500" cy="335" r="6"/>
+              <circle cx="440" cy="65" r="6"/><circle cx="125" cy="45" r="6"/>
+            </g>
+            <g class="mid-points">
+              <circle cx="295" cy="320" r="8"/><circle cx="470" cy="200" r="8"/>
+              <circle cx="282.5" cy="55" r="8"/><circle cx="107.5" cy="175" r="8"/>
+            </g>
+            <g class="vertex-labels">
+              <text x="62" y="331">A</text><text x="511" y="360">B</text>
+              <text x="450" y="51">C</text><text x="105" y="28">D</text>
+            </g>
+            <g class="mid-labels">
+              <text x="299" y="347">E</text><text x="485" y="204">F</text>
+              <text x="275" y="31">G</text><text x="78" y="175">H</text>
+            </g>
+          </svg>
+          <figcaption>ABCD is the original quadrilateral. E, F, G and H are the four midpoints.</figcaption>
+        </figure>
+
+        <div class="key-fact">
+          <strong>Remember:</strong> A midpoint is the exact halfway point of a line segment.
         </div>
-        <div class="proof-simple">
+
+        <div class="proof-section">
           <h3>Why is it true?</h3>
-          <p>By the triangle midpoint theorem:</p>
-          <p><strong>EF ∥ AC</strong> and <strong>HG ∥ AC</strong></p>
-          <p><strong>FG ∥ BD</strong> and <strong>HE ∥ BD</strong></p>
-          <p>So both pairs of opposite sides are parallel. Therefore, <strong>EFGH is a parallelogram.</strong></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="simple-section recap-simple">
-      <div class="shell simple-content">
-        <p class="simple-label">REMEMBER</p>
-        <h2>Three easy <em>steps</em></h2>
-        <div class="three-steps">
-          <p><b>1</b> Mark the four midpoints.</p>
-          <p><b>2</b> Join them in order.</p>
-          <p><b>3</b> You get a parallelogram!</p>
-        </div>
-        <div class="quiz-simple">
-          <h3>Quick question</h3>
-          <p>What shape do the four midpoints make?</p>
-          <form id="knowledge-quiz">
-            <label class="quiz-option"><input type="radio" name="answer" value="a"><span>A triangle</span></label>
-            <label class="quiz-option"><input type="radio" name="answer" value="b"><span>A parallelogram</span></label>
-            <label class="quiz-option"><input type="radio" name="answer" value="c"><span>A circle</span></label>
-            <button class="button button-primary quiz-submit" type="submit">Check answer</button>
-          </form>
-          <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
+          <p>We use the <strong>Triangle Midpoint Theorem:</strong> the line joining the midpoints of two sides of a triangle is parallel to its third side.</p>
+          <ol>
+            <li>In triangle ABC, <strong>EF ∥ AC</strong>.</li>
+            <li>In triangle ADC, <strong>HG ∥ AC</strong>. So, <strong>EF ∥ HG</strong>.</li>
+            <li>Similarly, <strong>FG ∥ BD</strong> and <strong>HE ∥ BD</strong>. So, <strong>FG ∥ HE</strong>.</li>
+          </ol>
+          <p class="proof-result">Both pairs of opposite sides are parallel. Therefore, <strong>EFGH is a parallelogram.</strong></p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="simple-footer">VARIGNON’S THEOREM · GEOMETRY MADE SIMPLE</footer>
+  <footer class="site-footer">MADE BY ANEESH</footer>
 </body>
 </html>
