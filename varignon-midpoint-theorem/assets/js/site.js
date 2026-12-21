@@ -1,17 +1,22 @@
 (() => {
   const progress = document.getElementById('reading-progress-bar');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // The blue drop plays automatically as each new part enters view.
+  const parts = [
+    document.getElementById('part1'),
+    document.getElementById('part2'),
+    document.getElementById('part3')
+  ].filter(Boolean);
   const splash = document.createElement('div');
   splash.className = 'scroll-drop-transition';
   splash.setAttribute('aria-hidden', 'true');
   splash.innerHTML = '<div class="scroll-drop-ripple"></div><div class="scroll-drop-blob"><span class="drop-shine"></span></div><i class="splash-particle particle-one"></i><i class="splash-particle particle-two"></i><i class="splash-particle particle-three"></i><i class="splash-particle particle-four"></i>';
   document.body.appendChild(splash);
 
-  let previousPart = 1;
-  let animationTimer = null;
+  let activePart = 0;
   let locked = false;
+  let touchY = null;
+  let releaseTimer = null;
+  let moveTimer = null;
 
   const updateProgress = () => {
     if (!progress) return;
@@ -49,39 +54,97 @@
     });
   }
 
-  const parts = [
-    document.getElementById('part1'),
-    document.getElementById('part2'),
-    document.getElementById('part3')
-  ].filter(Boolean);
-
-  const playDrop = () => {
-    if (reduceMotion || locked) return;
-    locked = true;
-    splash.classList.remove('play');
-    // Force a fresh animation when the next section is reached.
-    void splash.offsetWidth;
-    splash.classList.add('play');
-    window.clearTimeout(animationTimer);
-    animationTimer = window.setTimeout(() => {
-      splash.classList.remove('play');
-      locked = false;
-    }, 850);
+  const partAtViewportCenter = () => {
+    const center = window.scrollY + window.innerHeight * .5;
+    let found = 0;
+    parts.forEach((part, index) => {
+      if (center >= part.offsetTop) found = index;
+    });
+    return found;
   };
 
-  if ('IntersectionObserver' in window) {
-    const partObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const currentPart = parts.indexOf(entry.target) + 1;
-        if (currentPart > previousPart) {
-          previousPart = currentPart;
-          playDrop();
-        } else if (currentPart < previousPart) {
-          previousPart = currentPart;
-        }
-      });
-    }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
-    parts.forEach(part => partObserver.observe(part));
-  }
+  const updateActivePart = () => {
+    if (!locked) activePart = partAtViewportCenter();
+  };
+  window.addEventListener('scroll', updateActivePart, { passive: true });
+
+  // Keep the next section hidden beneath a full-screen splash until the drop lands.
+  const playDropTo = (nextIndex) => {
+    if (locked || reduceMotion || !parts[nextIndex]) return;
+    locked = true;
+    const target = parts[nextIndex];
+    const root = document.documentElement;
+    const oldOverflow = root.style.overflow;
+    root.style.overflow = 'hidden';
+    splash.classList.remove('play', 'show-next');
+    void splash.offsetWidth;
+    splash.classList.add('play');
+
+    // Move the page only after the expanding blue splash has covered it.
+    moveTimer = window.setTimeout(() => {
+      window.scrollTo(0, target.offsetTop);
+      activePart = nextIndex;
+      updateProgress();
+      splash.classList.add('show-next');
+    }, 620);
+
+    releaseTimer = window.setTimeout(() => {
+      splash.classList.remove('play', 'show-next');
+      root.style.overflow = oldOverflow;
+      locked = false;
+      updateProgress();
+    }, 1010);
+  };
+
+  const nextBoundaryReached = delta => {
+    if (delta <= 0 || activePart >= parts.length - 1) return false;
+    const next = parts[activePart + 1];
+    const bottomAfterScroll = window.scrollY + window.innerHeight + delta;
+    return bottomAfterScroll >= next.offsetTop - 1;
+  };
+
+  // Mouse wheel and trackpad: stop at the section boundary, then play the reveal.
+  window.addEventListener('wheel', event => {
+    if (locked) {
+      event.preventDefault();
+      return;
+    }
+    if (nextBoundaryReached(event.deltaY)) {
+      event.preventDefault();
+      playDropTo(activePart + 1);
+    }
+  }, { passive: false, capture: true });
+
+  // Touch screens use the same boundary gate.
+  window.addEventListener('touchstart', event => {
+    touchY = event.touches[0]?.clientY ?? null;
+  }, { passive: true });
+  window.addEventListener('touchmove', event => {
+    if (locked) {
+      event.preventDefault();
+      return;
+    }
+    const currentY = event.touches[0]?.clientY;
+    if (touchY === null || currentY === undefined) return;
+    const scrollDelta = touchY - currentY;
+    if (nextBoundaryReached(scrollDelta)) {
+      event.preventDefault();
+      touchY = null;
+      playDropTo(activePart + 1);
+    } else {
+      touchY = currentY;
+    }
+  }, { passive: false, capture: true });
+
+  // Keyboard scrolling should follow the same transition, too.
+  window.addEventListener('keydown', event => {
+    if (locked) {
+      if (['ArrowDown','PageDown',' ','End'].includes(event.key)) event.preventDefault();
+      return;
+    }
+    if (['ArrowDown','PageDown',' '].includes(event.key) && nextBoundaryReached(window.innerHeight * .85)) {
+      event.preventDefault();
+      playDropTo(activePart + 1);
+    }
+  }, true);
 })();
