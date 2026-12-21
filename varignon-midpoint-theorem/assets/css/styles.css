@@ -85,3 +85,111 @@ figcaption{text-align:center;color:#637b96;font-size:12px}
  .proof-copy h3{font-size:23px}.proof-copy>p:not(.section-label),.proof-copy ol{font-size:14px}
  .triangle-visual{width:min(100%,390px);margin:auto}.site-footer{font-size:11px;letter-spacing:1.1px}
 }
+
+/* Phone-first refinements */
+html{overflow-x:clip}
+body{min-width:280px;overflow-x:clip}
+svg{max-width:100%}
+@media(max-width:700px){
+  .site-header{padding:12px 14px}
+  .header-inner{
+    justify-content:center;
+    min-height:44px;
+    padding:0 48px;
+  }
+  .brand-mark{left:0;width:36px;height:36px;border-radius:12px}
+  .site-title{
+    max-width:100%;
+    text-align:center;
+    font-size:clamp(9px,2.5vw,11px);
+    line-height:1.35;
+    letter-spacing:.45px;
+    overflow-wrap:anywhere;
+  }
+  .header-doodle{right:0;width:42px}
+  .content-width{width:calc(100% - 32px)}
+  .author-section{padding:30px 0 32px}
+  .author-layout{gap:18px}
+  .author-copy>p:last-of-type{font-size:15px;line-height:1.65}
+  .author-art{
+    width:min(100%,420px);
+    padding:9px;
+    margin:0 auto;
+    transform:none;
+  }
+  .theorem-section{padding:32px 0 38px}
+  .theorem-statement{font-size:16px;line-height:1.6}
+  .theorem-diagram{
+    width:100%;
+    margin:20px auto 18px;
+    padding:10px 8px 8px;
+    border-width:2px;
+    border-radius:17px;
+  }
+  .diagram-topline{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    justify-content:stretch;
+    align-items:center;
+    gap:6px;
+    padding:2px 0 9px;
+  }
+  .diagram-topline span{
+    justify-content:center;
+    gap:5px;
+    text-align:center;
+    font-size:clamp(7px,2.2vw,9px);
+    line-height:1.35;
+    letter-spacing:0;
+  }
+  .diagram-topline i{width:9px;height:9px;flex:0 0 9px}
+  .vertex-labels,.mid-labels{font-size:24px}
+  .definition-row{
+    align-items:center;
+    gap:10px;
+    margin:14px auto 22px;
+    padding:11px 12px;
+  }
+  .definition-row p{font-size:13px;line-height:1.5}
+  .proof-section{grid-template-columns:minmax(0,1fr);gap:18px}
+  .proof-copy h3{font-size:24px}
+  .proof-copy>p:not(.section-label){font-size:15px;line-height:1.6}
+  .proof-copy ol{font-size:14px;line-height:1.6;padding-left:22px}
+  .proof-copy li{padding:5px 0 5px 2px}
+  .proof-result{font-size:14px;line-height:1.55;padding:12px 13px}
+  .triangle-visual{width:min(100%,390px);margin:0 auto;padding:12px}
+  .site-footer{
+    gap:12px;
+    padding:18px 12px;
+    padding-bottom:max(18px,env(safe-area-inset-bottom));
+    font-size:11px;
+    letter-spacing:1px;
+  }
+}
+@media(max-width:420px){
+  .site-header{padding:10px 12px}
+  .header-inner{min-height:42px;padding:0 39px}
+  .brand-mark{width:32px;height:32px;font-size:18px;border-radius:10px}
+  .header-doodle{width:34px}
+  .site-title{font-size:9px;letter-spacing:.25px}
+  .content-width{width:calc(100% - 28px)}
+  .author-section{padding:26px 0 28px}
+  h1{font-size:clamp(32px,9vw,39px);letter-spacing:-.8px}
+  h2{font-size:clamp(27px,7.7vw,34px);letter-spacing:-.6px}
+  .section-label{font-size:10px;letter-spacing:1px}
+  .theorem-diagram{padding:9px 6px 7px}
+  .diagram-topline span{font-size:7px}
+  .vertex-labels,.mid-labels{font-size:26px}
+  .definition-icon{flex-basis:34px;width:34px;height:34px}
+  .proof-copy h3{font-size:22px}
+  .triangle-visual{padding:10px}
+}
+@media(max-width:340px){
+  .header-inner{padding:0 35px}
+  .header-doodle{width:30px}
+  .site-title{font-size:8px}
+  .content-width{width:calc(100% - 24px)}
+  .diagram-topline{grid-template-columns:1fr}
+  .diagram-topline span{font-size:8px}
+  .site-footer{font-size:10px;gap:9px}
+}
