@@ -57,7 +57,7 @@
   $('proof-prev').addEventListener('click',()=>{if(step>0){step--;highlightStep();}});
   $('proof-next').addEventListener('click',()=>{
     if(step<2){step++;highlightStep();}
-    else {document.querySelector('.conclusion-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+    else {document.getElementById('conclusion-section').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
   });
   $('reshape-button').addEventListener('click',()=>{
     shapeIndex=(shapeIndex+1)%presets.length;
