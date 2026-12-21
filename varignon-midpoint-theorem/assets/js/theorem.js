@@ -52,7 +52,7 @@
     $('proof-step-text').textContent=item.text;
     $('proof-equation').innerHTML=item.equation;
     $('proof-prev').disabled=step===0;
-    $('proof-next').innerHTML=step===2?'See conclusion <span>✓</span>':'Next step <span>→</span>';
+    $('proof-next').innerHTML=step===2?'See the big finish <span>✓</span>':'Next! <span>→</span>';
   }
   $('proof-prev').addEventListener('click',()=>{if(step>0){step--;highlightStep();}});
   $('proof-next').addEventListener('click',()=>{
