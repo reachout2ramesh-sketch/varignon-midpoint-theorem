@@ -459,3 +459,5 @@ body{background:#fffdf6}
  html{scroll-behavior:auto}
  .page-transition .liquid,.page-transition .drop{animation:none!important}
 }
+
+.hero > .section-jump{grid-column:1/-1}
