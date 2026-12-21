@@ -4,146 +4,88 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffdf6">
-  <meta name="description" content="A fun, simple, one-page introduction to Varignon's theorem.">
-  <title>Shape Explorers — Varignon's Theorem</title>
+  <meta name="description" content="A simple visual explanation of Varignon's theorem for students.">
+  <title>Varignon's Theorem — Shape Explorers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script defer src="assets/js/site.js"></script>
-  <script defer src="assets/js/theorem.js"></script>
   <script defer src="assets/js/explore.js"></script>
 </head>
-<body data-page="01" id="top">
-  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Shape Explorers home">
+<body id="top">
+  <header class="site-header simple-header">
+    <a class="brand" href="#top" aria-label="Back to top">
       <span class="brand-mark">V<span>.</span></span>
-      <span class="brand-name">SHAPE EXPLORERS<small>LET’S HAVE SOME GEOMETRY FUN</small></span>
+      <span class="brand-name">SHAPE EXPLORERS<small>VARIGNON’S THEOREM</small></span>
     </a>
-    <span class="header-note scroll-header-note">SCROLL TO EXPLORE <span>↓</span></span>
   </header>
 
   <main>
-    <section class="hero shell" id="part1">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE MATHS MAGIC <span class="issue">PART 1 OF 3</span></p>
-        <h1>FOUR SIDES.<br><em>ONE BIG SECRET!</em></h1>
-        <p class="hero-intro">What happens when we join the middle points of a four-sided shape? Let’s find out!</p>
-        <p class="scroll-cue">JUST SCROLL DOWN <span>↓</span></p>
+    <section class="simple-hero shell">
+      <div>
+        <p class="simple-label">A LITTLE GEOMETRY</p>
+        <h1>THE SECRET<br><em>FOUR-SIDED SHAPE</em></h1>
+        <p class="simple-intro">Pierre Varignon was a French mathematician. His theorem shows a special shape hiding inside every quadrilateral.</p>
       </div>
-      <div class="hero-art reveal reveal-delay-2" aria-label="A four-sided shape with its four middle points joined to make a parallelogram">
-        <div class="art-topline"><span>LOOK INSIDE!</span><span>THE SECRET SHAPE</span></div>
-        <svg class="hero-diagram" viewBox="0 0 560 440" role="img" aria-labelledby="hero-svg-title hero-svg-desc">
-          <title id="hero-svg-title">The hidden parallelogram</title>
-          <desc id="hero-svg-desc">The four middle points of a blue quadrilateral are joined to make a yellow parallelogram.</desc>
-          <defs><pattern id="hero-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce4ed" stroke-width=".75"/></pattern></defs>
-          <rect x="22" y="18" width="516" height="398" rx="4" fill="url(#hero-grid)" opacity=".8"/>
-          <path d="M92 322 L455 354 L385 74 L128 48 Z" fill="#e8f0f8" stroke="#1e5a91" stroke-width="3"/>
-          <path d="M273.5 338 L420 214 L256.5 61 L110 185 Z" fill="#f6e8a9" fill-opacity=".85" stroke="#c39a22" stroke-width="3.5"/>
-          <path d="M92 322L385 74 M455 354L128 48" stroke="#6e8ba7" stroke-width="1.6" stroke-dasharray="6 7" opacity=".65"/>
-          <g fill="#1e5a91"><circle cx="92" cy="322" r="5"/><circle cx="455" cy="354" r="5"/><circle cx="385" cy="74" r="5"/><circle cx="128" cy="48" r="5"/></g>
-          <g fill="#c39a22" stroke="#fff" stroke-width="2"><circle cx="273.5" cy="338" r="7"/><circle cx="420" cy="214" r="7"/><circle cx="256.5" cy="61" r="7"/><circle cx="110" cy="185" r="7"/></g>
-          <g class="diagram-labels"><text x="67" y="342">A</text><text x="465" y="373">B</text><text x="398" y="62">C</text><text x="108" y="34">D</text><text x="279" y="363">E</text><text x="432" y="211">F</text><text x="258" y="43">G</text><text x="78" y="185">H</text></g>
-          <g fill="#1e5a91" font-size="11" font-weight="700" letter-spacing="1"><text x="37" y="400">BIG SHAPE</text><text x="358" y="400" fill="#967316">MIDDLE SHAPE</text></g>
+      <div class="simple-hero-art" aria-hidden="true">
+        <span class="art-star star-one">✦</span>
+        <span class="art-star star-two">✳</span>
+        <svg viewBox="0 0 440 330" role="img" aria-label="A quadrilateral with the four side midpoints joined to form a parallelogram">
+          <path d="M54 246 L365 270 L305 52 L105 38 Z" fill="#dcedff" stroke="#2468c7" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M209.5 258 L335 161 L205 45 L79.5 142 Z" fill="#ffe49a" stroke="#dfaa24" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M54 246 L305 52 M365 270 L105 38" stroke="#78a5d7" stroke-width="2.5" stroke-dasharray="7 7"/>
+          <g fill="#2468c7"><circle cx="54" cy="246" r="6"/><circle cx="365" cy="270" r="6"/><circle cx="305" cy="52" r="6"/><circle cx="105" cy="38" r="6"/></g>
+          <g fill="#dfaa24" stroke="#fff" stroke-width="2"><circle cx="209.5" cy="258" r="8"/><circle cx="335" cy="161" r="8"/><circle cx="205" cy="45" r="8"/><circle cx="79.5" cy="142" r="8"/></g>
+          <g font-family="Fuzzy Bubbles, sans-serif" font-size="16" font-weight="700" fill="#174a8e">
+            <text x="30" y="269">A</text><text x="375" y="289">B</text><text x="313" y="39">C</text><text x="89" y="27">D</text>
+            <text x="216" y="284" fill="#94680c">E</text><text x="347" y="158" fill="#94680c">F</text><text x="205" y="25" fill="#94680c">G</text><text x="54" y="142" fill="#94680c">H</text>
+          </g>
         </svg>
-        <div class="art-caption"><span class="caption-dot"></span> Four middle points make a parallelogram!</div>
-      </div>
-
-      <div class="who-card reveal" id="who">
-        <span class="who-spark">✦</span>
-        <div><p class="eyebrow blue">MEET THE MATHEMATICIAN</p><h2>Who was Pierre Varignon?</h2>
-        <p>He was a French mathematician who lived from 1654 to 1722. He loved studying shapes and how things move. This famous shape rule is named after him.</p></div>
+        <p>Four midpoints make a parallelogram.</p>
       </div>
     </section>
 
-    <section class="one-section theorem-section" id="part2">
-      <div class="shell">
-        <div class="part-heading reveal">
-          <p class="eyebrow blue"><span class="part-number">02</span> THE BIG IDEA</p>
-          <h2>Here’s the <em>shape trick!</em></h2>
-          <p>Mark the middle of each side. Join the four points in order. The new shape is always a parallelogram!</p>
+    <section class="simple-section theorem-simple" id="theorem">
+      <div class="shell simple-content">
+        <p class="simple-label">THE MAIN IDEA</p>
+        <h2>Varignon’s <em>theorem</em></h2>
+        <div class="simple-rule">
+          Mark the midpoint of each side of any quadrilateral. Join the four midpoints in order. The shape formed is always a <strong>parallelogram.</strong>
         </div>
-        <div class="theorem-banner reveal">
-          <span class="theorem-badge">VARIGNON’S THEOREM</span>
-          <strong>The four middle points of any quadrilateral form a parallelogram when joined in order.</strong>
-        </div>
-
-        <div class="interactive-layout one-interactive">
-          <div class="diagram-panel reveal">
-            <div class="diagram-toolbar">
-              <span><i class="live-dot"></i> TRY DIFFERENT SHAPES</span>
-              <button id="reshape-button" class="quiet-button" type="button">Try another shape <span>⟳</span></button>
-            </div>
-            <svg id="proof-diagram" viewBox="0 0 500 360" role="img" aria-labelledby="proof-svg-title proof-svg-desc">
-              <title id="proof-svg-title">Try Varignon's theorem with different quadrilaterals</title>
-              <desc id="proof-svg-desc">A blue quadrilateral with its yellow midpoint parallelogram inside.</desc>
-              <defs><pattern id="proof-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#dce4ed" stroke-width=".7"/></pattern></defs>
-              <rect x="10" y="10" width="480" height="340" fill="url(#proof-grid)"/>
-              <polygon id="quad-fill" points="" fill="#e5eef7" fill-opacity=".85"/>
-              <polygon id="varignon-fill" points="" fill="#f4df8c" fill-opacity=".58"/>
-              <polyline id="quad-outline" points="" fill="none" stroke="#245d91" stroke-width="3" stroke-linejoin="round"/>
-              <line id="diag-ac" x1="0" y1="0" x2="0" y2="0" class="diagram-diagonal"/>
-              <line id="diag-bd" x1="0" y1="0" x2="0" y2="0" class="diagram-diagonal"/>
-              <g id="midpoint-edges"><line id="edge-ef"/><line id="edge-fg"/><line id="edge-gh"/><line id="edge-he"/></g>
-              <g id="vertex-points"></g><g id="midpoint-points"></g>
-              <g class="diagram-legend"><text x="24" y="330">BLUE = ORIGINAL SHAPE</text><text x="294" y="330" fill="#9b7917">YELLOW = NEW SHAPE</text></g>
-            </svg>
-            <div class="diagram-bottom"><span>The yellow shape stays a parallelogram!</span><span class="coordinate-tag">A · B · C · D / E · F · G · H</span></div>
-          </div>
-
-          <div class="proof-panel reveal reveal-delay-1">
-            <div class="proof-panel-top"><span class="eyebrow blue">WHY DOES IT WORK?</span><span id="proof-count" class="proof-count">01 — 03</span></div>
-            <div class="proof-progress"><span id="proof-progress-fill"></span></div>
-            <article class="proof-step-content" aria-live="polite">
-              <span id="proof-step-kicker" class="step-kicker">STEP 1</span>
-              <h3 id="proof-step-title">Look at triangle ABC.</h3>
-              <p id="proof-step-text">E and F are the middle points of AB and BC. The triangle midpoint rule tells us that EF is parallel to AC.</p>
-              <div id="proof-equation" class="equation-card">EF ∥ AC</div>
-            </article>
-            <div class="proof-controls"><button id="proof-prev" class="circle-control" type="button" aria-label="Previous step" disabled>←</button><button id="proof-next" class="button button-primary" type="button">Next step <span>→</span></button></div>
-            <p class="proof-hint">Follow the highlighted lines as you go.</p>
-          </div>
-        </div>
-
-        <div class="remember-strip reveal" id="conclusion-section">
-          <span class="remember-icon">★</span>
-          <p><strong>Remember:</strong> A parallelogram has two pairs of opposite sides that are parallel. We found both pairs, so the theorem is proved!</p>
+        <div class="proof-simple">
+          <h3>Why is it true?</h3>
+          <p>By the triangle midpoint theorem:</p>
+          <p><strong>EF ∥ AC</strong> and <strong>HG ∥ AC</strong></p>
+          <p><strong>FG ∥ BD</strong> and <strong>HE ∥ BD</strong></p>
+          <p>So both pairs of opposite sides are parallel. Therefore, <strong>EFGH is a parallelogram.</strong></p>
         </div>
       </div>
     </section>
 
-    <section class="one-section recap-section" id="part3">
-      <div class="shell">
-        <div class="part-heading reveal">
-          <p class="eyebrow blue"><span class="part-number">03</span> QUICK RECAP</p>
-          <h2>Three things to <em>remember!</em></h2>
-          <p>That’s the whole idea. Here are the important points in a nutshell.</p>
+    <section class="simple-section recap-simple">
+      <div class="shell simple-content">
+        <p class="simple-label">REMEMBER</p>
+        <h2>Three easy <em>steps</em></h2>
+        <div class="three-steps">
+          <p><b>1</b> Mark the four midpoints.</p>
+          <p><b>2</b> Join them in order.</p>
+          <p><b>3</b> You get a parallelogram!</p>
         </div>
-        <div class="recap-grid">
-          <article class="recap-card recap-yellow reveal"><span>1</span><h3>Find the middle</h3><p>Mark the halfway point on each of the four sides.</p></article>
-          <article class="recap-card recap-blue reveal reveal-delay-1"><span>2</span><h3>Join the dots</h3><p>Connect the four middle points one after another.</p></article>
-          <article class="recap-card recap-mint reveal reveal-delay-2"><span>3</span><h3>Spot the shape</h3><p>You will always get a parallelogram!</p></article>
+        <div class="quiz-simple">
+          <h3>Quick question</h3>
+          <p>What shape do the four midpoints make?</p>
+          <form id="knowledge-quiz">
+            <label class="quiz-option"><input type="radio" name="answer" value="a"><span>A triangle</span></label>
+            <label class="quiz-option"><input type="radio" name="answer" value="b"><span>A parallelogram</span></label>
+            <label class="quiz-option"><input type="radio" name="answer" value="c"><span>A circle</span></label>
+            <button class="button button-primary quiz-submit" type="submit">Check answer</button>
+          </form>
+          <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
         </div>
-
-        <div class="quiz-wrap reveal">
-          <div class="quiz-intro"><p class="eyebrow blue">YOUR TURN!</p><h2>Quick <em>quiz time.</em></h2><p>One question. You’ve got this!</p></div>
-          <div class="quiz-card">
-            <p class="quiz-question">What shape do the four middle points make when we join them in order?</p>
-            <form id="knowledge-quiz">
-              <label class="quiz-option"><input type="radio" name="answer" value="a"><span class="option-letter">A</span><span>A triangle</span></label>
-              <label class="quiz-option"><input type="radio" name="answer" value="b"><span class="option-letter">B</span><span>A parallelogram</span></label>
-              <label class="quiz-option"><input type="radio" name="answer" value="c"><span class="option-letter">C</span><span>A circle</span></label>
-              <button class="button button-primary quiz-submit" type="submit">Check my answer <span>✓</span></button>
-            </form>
-            <div id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></div>
-          </div>
-        </div>
-        <div class="end-note reveal"><span>✦</span><p>Well done, Shape Explorer!</p><a href="#top">Back to the top ↑</a></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">V<span>.</span></span><span class="brand-name">SHAPE EXPLORERS<small>LET’S HAVE SOME GEOMETRY FUN</small></span></a><p>VARIGNON’S THEOREM MADE SIMPLE</p><div><a href="#top">Back to top ↑</a><span>© 2026</span></div></div></footer>
+  <footer class="simple-footer">VARIGNON’S THEOREM · GEOMETRY MADE SIMPLE</footer>
 </body>
 </html>
