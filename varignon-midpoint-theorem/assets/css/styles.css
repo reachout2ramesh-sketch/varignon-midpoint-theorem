@@ -84,3 +84,143 @@ h2 em,.page-hero h1 em,.hero h1 em,blockquote em{color:#2563eb;font-style:normal
 @keyframes dropFall{0%{top:-20%;opacity:0;transform:translateX(-50%) rotate(45deg) scale(.2)}25%{opacity:1;transform:translateX(-50%) rotate(45deg) scale(1)}70%{top:55%;transform:translateX(-50%) rotate(45deg) scale(.8,1.15)}100%{top:120%;opacity:0;transform:translateX(-50%) rotate(45deg) scale(.35,1.2)}}
 @media(max-width:760px){.hero{width:100%;padding:62px 22px 55px;gap:34px}.hero:before{width:115%;height:64%;left:-12%;top:-3%;border-radius:0 0 48% 10%/0 0 24% 10%;transform:none}.hero:after{display:none}.hero h1{font-size:clamp(48px,12vw,72px);letter-spacing:-2.8px}.hero-art{max-width:520px}.page-hero-grid{grid-template-columns:1fr 95px}.page-hero h1{font-size:clamp(40px,10vw,58px)}.vector-doodle.doodle-cross{right:8%;top:4%}}
 @media(prefers-reduced-motion:reduce){.hero-art,.vector-doodle,.page-transition .liquid,.page-transition .drop{animation:none!important}.hero-copy>*{animation:none!important}}
+
+
+/* === BUBBLY TYPE + MOBILE POLISH === */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&display=swap');
+:root{--bubble-font:"Baloo 2", "Trebuchet MS", sans-serif}
+html{width:100%;overflow-x:clip}
+body,body *{font-family:var(--bubble-font)!important}
+body{font-size:16px;line-height:1.65;letter-spacing:.05px}
+h1,h2,h3,h4,p,a,button,small,strong,label,input,textarea,select,blockquote,.eyebrow,.brand-name,.main-nav a,.button,.text-link,.page-number-card,.proof-step-content,.quiz-option,.calc-row,.footer-inner{font-family:var(--bubble-font)!important}
+.hero h1,.page-hero h1,.intro-heading h2,.definition-title h2,.interactive-heading h2,.conclusion-grid h2,.chapter-footer h2,.worked-intro h2,.knowledge-grid h2,.closing-note h2{font-weight:800;letter-spacing:-1.1px}
+.hero h1{line-height:1.02;letter-spacing:-2px}
+.page-hero h1{line-height:1.04;letter-spacing:-1.5px}
+button,.button,.circle-control,.quiet-button,.quiz-option,.menu-toggle{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f5ad32;outline-offset:4px}
+img,svg{max-width:100%}
+@media(max-width:760px){
+  html,body{max-width:100%;overflow-x:clip}
+  .shell{width:calc(100% - 36px);max-width:560px}
+  .site-header{height:68px;padding-inline:18px}
+  .brand{gap:9px}
+  .brand-name{font-size:10px;line-height:1.25}
+  .brand-name small{font-size:8px}
+  .menu-toggle{width:46px;height:46px;display:grid;place-content:center;border-radius:14px;background:#eaf4ff}
+  .menu-toggle i{width:21px;height:2px;margin:3px;border-radius:5px;background:#1749ad}
+  .main-nav{top:67px;padding:12px 18px 18px;border-radius:0 0 20px 20px}
+  .main-nav a{min-height:44px;display:flex;align-items:center;padding:10px 12px;border-radius:12px}
+  .hero{padding:56px 19px 48px;gap:29px}
+  .hero-copy{padding:7px 0 0}
+  .hero .eyebrow{font-size:10px;margin-bottom:19px}
+  .hero h1{font-size:clamp(45px,11.5vw,68px);line-height:1.04;letter-spacing:-1.8px;overflow-wrap:normal}
+  .hero-actions{margin-top:25px}
+  .hero-actions .button{min-height:50px;padding:13px 21px;font-size:15px}
+  .hero-art{width:min(100%,520px);padding:13px;border-radius:22px}
+  .art-topline{font-size:9px}
+  .art-caption{font-size:10px;line-height:1.35}
+  .section{padding-top:49px;padding-bottom:56px}
+  .section-index{font-size:9px;margin-bottom:24px}
+  .intro-heading h2,.definition-title h2{font-size:clamp(34px,9vw,43px)}
+  .intro-grid,.definition-grid,.conclusion-grid,.worked-grid,.knowledge-grid{gap:20px}
+  .intro-text,.conclusion-copy{font-size:14px;line-height:1.75}
+  .intro-text .lead{font-size:19px}
+  .timeline-band{padding:48px 0 54px}
+  .timeline-inner{gap:24px}
+  .timeline-heading h2{font-size:27px}
+  .timeline-items{gap:24px 14px}
+  .timeline-year{font-size:24px}
+  .timeline-item p{font-size:13px}
+  .timeline-item small{font-size:11px}
+  .quote-section{padding:54px 18px}
+  blockquote{font-size:clamp(25px,7vw,34px);line-height:1.35}
+  .next-chapter{margin-bottom:48px;padding:29px 0}
+  .next-chapter h2{font-size:25px;line-height:1.15}
+  .next-chapter p:not(.eyebrow){font-size:12px}
+  .chapter-arrow{width:46px;height:46px;flex-basis:46px}
+  .page-hero{padding-top:43px;padding-bottom:32px}
+  .page-hero>.eyebrow{margin-bottom:21px}
+  .page-hero-grid{grid-template-columns:minmax(0,1fr) 82px;gap:10px}
+  .page-hero h1{font-size:clamp(36px,9.5vw,55px);line-height:1.03;letter-spacing:-1.2px;overflow-wrap:anywhere}
+  .page-number-card{height:112px;padding:10px;border-radius:17px}
+  .page-number-card strong{font-size:42px;margin:5px 0}
+  .page-number-card>span,.page-number-card small{font-size:7px;letter-spacing:.7px}
+  .definition-section{padding-top:12px;padding-bottom:46px}
+  .theorem-statement{padding:20px;border-radius:18px}
+  .theorem-statement>p{font-size:18px;line-height:1.55}
+  .statement-foot{font-size:7px;gap:10px;flex-wrap:wrap}
+  .midpoint-note{padding:14px 15px;margin-top:22px}
+  .midpoint-note p{font-size:12px}
+  .interactive-section{padding:47px 0 51px}
+  .interactive-heading{margin-bottom:20px}
+  .interactive-heading h2{font-size:clamp(30px,8vw,37px);line-height:1.08}
+  .interactive-heading>p{font-size:12px;line-height:1.65}
+  .interactive-layout{gap:13px}
+  .diagram-panel{padding:10px;border-radius:17px}
+  .diagram-toolbar>span{font-size:8px;letter-spacing:1px}
+  .diagram-panel svg{width:100%;height:auto;max-height:340px}
+  .diagram-bottom{font-size:8px;line-height:1.4;flex-direction:row;flex-wrap:wrap}
+  .proof-panel{padding:20px;border-radius:17px;min-height:0}
+  .proof-step-content h3{font-size:23px}
+  .proof-step-content p{font-size:13px;min-height:0;line-height:1.7}
+  .equation-card{font-size:17px}
+  .proof-controls{gap:10px}
+  .circle-control{width:44px;height:44px;flex:0 0 44px}
+  .proof-controls .button{min-height:44px;font-size:12px}
+  .conclusion-section{padding-top:49px;padding-bottom:50px}
+  .conclusion-grid h2{font-size:32px;line-height:1.12}
+  .final-equation{font-size:15px}
+  .chapter-footer{padding-top:27px;padding-bottom:35px;align-items:flex-start}
+  .chapter-footer h2{font-size:24px;line-height:1.1}
+  .chapter-footer .button{min-height:44px;white-space:nowrap}
+  .properties-section{padding-bottom:45px}
+  .property-grid{gap:11px}
+  .property-card{padding:19px;border-radius:18px}
+  .property-card h3{font-size:22px}
+  .property-card>p:not(.eyebrow){font-size:12px;line-height:1.65}
+  .property-formula{font-size:14px}
+  .worked-section{padding:49px 0}
+  .worked-intro h2{font-size:36px;line-height:1.08}
+  .worked-intro>p:not(.eyebrow){font-size:13px;line-height:1.7}
+  .calculation-panel{padding:15px;border-radius:17px}
+  .calc-row{grid-template-columns:30px minmax(0,1fr) auto;gap:8px;padding:13px 0}
+  .calc-row strong{font-size:12px}
+  .calc-row small{font-size:10px;line-height:1.4}
+  .calc-row>b{font-size:14px;white-space:nowrap}
+  .calc-result{padding:14px}
+  .knowledge-section{padding-top:49px;padding-bottom:48px}
+  .knowledge-grid h2{font-size:35px;line-height:1.1}
+  .quiz-card{padding:18px;border-radius:17px}
+  .quiz-question{font-size:18px;line-height:1.4}
+  .quiz-option{min-height:45px;padding:10px;font-size:12px;border-radius:10px}
+  .quiz-submit{min-height:46px}
+  .quiz-feedback{font-size:12px}
+  .closing-note{padding:10px 0 58px}
+  .closing-note h2{font-size:clamp(32px,8.5vw,42px);line-height:1.08}
+  .closing-note>p:not(.eyebrow){font-size:13px;line-height:1.7}
+  .site-footer{padding:20px 0}
+  .footer-inner{gap:12px}
+  .footer-inner>div{font-size:10px;gap:12px}
+}
+@media(max-width:420px){
+  .shell{width:calc(100% - 30px)}
+  .hero{padding-inline:16px}
+  .hero h1{font-size:clamp(42px,11.2vw,52px);letter-spacing:-1.4px}
+  .page-hero-grid{grid-template-columns:minmax(0,1fr) 72px;gap:8px}
+  .page-hero h1{font-size:clamp(33px,9vw,42px)}
+  .page-number-card{height:103px}
+  .page-number-card strong{font-size:37px}
+  .diagram-bottom{font-size:7px}
+  .footer-brand .brand-name{font-size:8px}
+  .footer-inner>div{font-size:9px;gap:8px}
+  .chapter-footer{flex-direction:column;align-items:flex-start}
+  .chapter-footer .button{margin-top:4px}
+}
+@media(max-width:350px){
+  .hero h1{font-size:40px}
+  .page-hero h1{font-size:31px}
+  .page-hero-grid{grid-template-columns:minmax(0,1fr) 66px}
+  .page-number-card{padding:7px}
+  .calc-row{grid-template-columns:26px minmax(0,1fr)}
+  .calc-row>b{grid-column:2}
+}
